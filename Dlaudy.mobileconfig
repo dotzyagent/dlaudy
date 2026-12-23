@@ -4,9 +4,9 @@
 <key>PayloadContent</key><array><dict>
 <key>FullScreen</key><true/>
 <key>IsRemovable</key><true/>
-<key>Label</key><string>Dlaud</string>
-<key>PayloadDescription</key><string>Dlaud web app</string>
-<key>PayloadDisplayName</key><string>Dlaud</string>
+<key>Label</key><string>Dlaudy</string>
+<key>PayloadDescription</key><string>Dlaudy web app</string>
+<key>PayloadDisplayName</key><string>Dlaudy</string>
 <key>PayloadIdentifier</key><string>app.dlaud.webclip</string>
 <key>PayloadType</key><string>com.apple.webClip.managed</string>
 <key>PayloadUUID</key><string>7B2E8C10-1234-4A5B-9C6D-1234567890AB</string>
@@ -14,8 +14,8 @@
 <key>Precomposed</key><true/>
 <key>URL</key><string>https://dlaud.vercel.app</string>
 </dict></array>
-<key>PayloadDescription</key><string>Add Dlaud to home screen</string>
-<key>PayloadDisplayName</key><string>Dlaud</string>
+<key>PayloadDescription</key><string>Add Dlaudy to home screen</string>
+<key>PayloadDisplayName</key><string>Dlaudy</string>
 <key>PayloadIdentifier</key><string>app.dlaud.profile</string>
 <key>PayloadOrganization</key><string>GhostMox</string>
 <key>PayloadRemovalDisallowed</key><false/>
